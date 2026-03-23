@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="CodeFuture programming courses for kids and teens ages 8–18. Learn Scratch, Web Development, Python and AI through fun interactive projects.">
+        <title>CodeFuture – Programming for Kids</title>
+
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/responsive.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <header class="header">
+        <nav class="nav">
+
+<h1 class="logo">CodeFuture</h1>
+<div class="hamburger" id="hamburger">☰</div>
+
+<ul class="nav-links" id="navLinks">
+<li><a href="#hero">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#courses">Courses</a></li>
+<li><a href="#pricing">Pricing</a></li>
+<li><a href="#contact" class="btn-primary">Enroll</a></li>
+</ul>
+
+</nav>
+</header>
+
+
+<section id="hero" class="hero">
+<div class="hero-container">
+
+<div class="hero-text">
+<h1>
+Build the Future with 
+<span class="highlight">Confident Programmers</span>
+</h1>
+
+<p class="hero-sub">
+Interactive programming education for kids & teens
+<strong>(ages 8–18)</strong>
+</p>
+
+<div class="hero-actions">
+<a href="#contact" class="btn-primary">Start Learning</a>
+<a href="#courses" class="btn-outline">Explore Courses</a>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<section id="about" class="section">
+
+<h2>About the Instructor</h2>
+
+<div class="about-content">
+
+<img src="assets/images/img.jpg" alt="Programming instructor teaching kids coding">
+
+<div class="about-text">
+
+<p>
+I am a programming instructor dedicated to teaching children through interactive and project-based learning. My goal is to make programming enjoyable, engaging, and easy to understand for young learners.
+</p>
+
+<p>
+Instead of focusing only on theory, I encourage students to learn by creating real projects that help them explore technology in a fun and practical way.
+</p>
+
+<p>
+Over time, I have had the opportunity to teach more than 100 students who were interested in learning programming from a young age.
+</p>
+
+<p>
+Together with my students, we have completed more than 50 projects, including simple games, websites, and interactive applications.
+</p>
+
+<p>
+Creating a safe, positive, and supportive learning environment is one of my top priorities so every child feels comfortable asking questions and learning at their own pace.
+</p>
+
+</div>
+</div>
+</section>
+
+
+
+<section id="courses" class="section dark">
+
+<h2>Courses</h2>
+
+<input type="text" id="courseSearch" placeholder="Search course..." class="search">
+
+<div class="course-grid">
+
+<div class="course-card" onclick="openCourse('scratch')">
+<img src="assets/images/scratch.png" class="course-logo" alt="Scratch programming course">
+<h3>Scratch</h3>
+<p>Visual programming, games & animations</p>
+<button class="details-btn">View Details</button>
+</div>
+
+<div class="course-card" onclick="openCourse('html')">
+<img src="assets/images/html.png" class="course-logo" alt="HTML and CSS course">
+<h3>HTML & CSS</h3>
+<p>Website fundamentals with HTML and CSS</p>
+<button class="details-btn">View Details</button>
+</div>
+
+<div class="course-card" onclick="openCourse('js')">
+<img src="assets/images/js.png" class="course-logo" alt="JavaScript course">
+<h3>JavaScript</h3>
+<p>Interactive web, animations, and games</p>
+<button class="details-btn">View Details</button>
+</div>
+
+<div class="course-card" onclick="openCourse('python')">
+<img src="assets/images/python.png" class="course-logo" alt="Python course">
+<h3>Python</h3>
+<p>Logic & problem solving</p>
+<button class="details-btn">View Details</button>
+</div>
+
+<div class="course-card" onclick="openCourse('ai')">
+<img src="assets/images/ai.png" class="course-logo" alt="Artificial Intelligence basics">
+<h3>AI & ML</h3>
+<p>Introduction to AI & ML Concepts</p>
+<button class="details-btn">View Details</button>
+</div>
+
+<div class="course-card" onclick="openCourse('mobile')">
+<img src="assets/images/mobile.png" class="course-logo" alt="Mobile app development course">
+<h3>Mobile Apps</h3>
+<p>Beginner app development</p>
+<button class="details-btn">View Details</button>
+</div>
+
+<div class="course-card" onclick="openCourse('php')">
+<img src="assets/images/php.png" class="course-logo" alt="PHP & MySQL development course">
+<h3>PHP & MySQL</h3>
+<p>Dynamic websites with PHP & MySQL</p>
+<button class="details-btn">View Details</button>
+</div>
+
+<div class="course-card" onclick="openCourse('wordpress')">
+<img src="assets/images/wordpress.png" class="course-logo" alt="WordPress development course">
+<h3>WordPress</h3>
+<p>Website creation with WordPress</p>
+<button class="details-btn">View Details</button>
+</div>
+
+</div>
+</section>
+
+
+
+<div id="courseModal" class="course-modal">
+
+<div class="modal-content">
+
+<span class="close-modal" onclick="closeCourse()">×</span>
+
+<img id="modalImage" class="modal-logo" alt="Course logo">
+
+<h2 id="modalTitle"></h2>
+
+<p id="modalDesc"></p>
+
+<button onclick="toggleTopics()" class="btn-primary">View Topics</button>
+
+<ul id="courseTopics" class="topics-list"></ul>
+
+</div>
+</div>
+
+
+
+<section id="pricing" class="section">
+
+<h2>Pricing Plans</h2>
+
+<p class="pricing-sub">
+Choose the right learning pace for your child
+</p>
+
+<div class="pricing-grid">
+
+
+<div class="price-card">
+
+<h3>Starter</h3>
+
+<p class="price">€50 / month</p>
+
+<ul>
+<li>2 lessons per week</li>
+<li>1 hour per lesson</li>
+<li>Basic programming concepts</li>
+<li>Scratch & Logic Games</li>
+<li>Perfect for beginners</li>
+</ul>
+
+<a href="#contact" class="btn-primary">Enroll</a>
+
+</div>
+
+
+
+<div class="price-card popular">
+
+<span class="badge">Most Popular</span>
+
+<h3>Standard</h3>
+
+<p class="price">€100 / month</p>
+
+<ul>
+<li>4 lessons per week</li>
+<li>1 hour per lesson</li>
+<li>Web development basics</li>
+<li>HTML, CSS & JavaScript</li>
+<li>Small real projects</li>
+</ul>
+
+<a href="#contact" class="btn-primary">Enroll</a>
+
+</div>
+
+
+
+<div class="price-card">
+
+<h3>Pro</h3>
+
+<p class="price">€150 / month</p>
+
+<ul>
+<li>5 lessons per week</li>
+<li>1 hour per lesson</li>
+<li>Advanced programming</li>
+<li>Python & AI basics</li>
+<li>Build real applications</li>
+</ul>
+
+<a href="#contact" class="btn-primary">Enroll</a>
+
+</div>
+
+</div>
+
+
+
+<div class="parent-app-info">
+
+<h3>Communication with Parents</h3>
+
+<p>
+We also offer a special app for parents. Through this app, parents can maintain ongoing communication with teachers and track their child’s progress.
+</p>
+
+<p>
+Parents can view the activities their child has completed during class, the projects they have created, and the development of their programming skills.
+</p>
+
+</div>
+
+</section>
+
+
+
+<section id="contact" class="section dark">
+
+<h2>Enroll Your Child</h2>
+
+<form id="enrollForm" class="form">
+
+<input type="text" id="childName" placeholder="Child Name" required>
+
+<input type="number" id="age" placeholder="Age" required>
+
+<input type="email" id="email" placeholder="Parent Email" required>
+
+<textarea id="interests" placeholder="Child’s Learning Interests" required></textarea>
+
+<button type="submit" class="btn-primary">Submit</button>
+
+</form>
+
+<p id="formMsg">✔ Enrollment submitted successfully!</p>
+
+</section>
+
+
+
+<footer class="footer">
+<p>© 2026 CodeFuture</p>
+</footer>
+
+
+<script src="js/main.js"></script>
+<script src="js/animations.js"></script>
+
+</body>
+</html>
